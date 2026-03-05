@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-zen-bg: #0A0A0B;
+  --color-zen-card: #161618;
+  --color-zen-accent: #8B5CF6;
+  --color-zen-emerald: #10B981;
+  --color-zen-rose: #F43F5E;
+}
+
+@layer base {
+  body {
+    @apply bg-zen-bg text-white font-sans antialiased;
+  }
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10;
+}
